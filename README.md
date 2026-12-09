@@ -2,7 +2,7 @@
 
 An interactive portfolio built as a small computer network. Click a device on the map (router, switch, servers, printer) and a data packet travels along the cables to fetch that section: about me, projects, experience, skills, education, certifications and contact.
 
-**Live site:** https://parth-savaliya24.github.io/career-hub/
+**Live site:** https://parth-savaliya24.github.io/
 
 Built with plain HTML, CSS, SVG and JavaScript. No frameworks, no build step.
 
