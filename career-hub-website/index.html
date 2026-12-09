@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parth Savaliya Network Portfolio</title>
+<meta name="description" content="Parth Savaliya, IT graduate from Sheridan College. An interactive network-map portfolio covering IT support, networking, cloud and software projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Parth Savaliya | IT Portfolio">
+<meta property="og:description" content="Parth Savaliya, IT graduate from Sheridan College. An interactive network-map portfolio covering IT support, networking, cloud and software projects.">
+<meta property="og:url" content="https://parth-savaliya24.github.io/career-hub/">
+<meta property="og:image" content="https://parth-savaliya24.github.io/career-hub/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident IT graduate who thinks in networks; a recruiter can still grab the résumé in one click
+   IDEA: the portfolio is a small office network; every device is one part of the portfolio
+   PICTURE: a topology map with metro-style colour cables; a packet travels to the device you click
+   COLOUR and TYPE: white ground, ink devices, one colour per cable; Figtree + JetBrains Mono
+   LAYOUT: photo, name and quick links, then map (left) + server reply panel (right); stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#14171c,#e8ecf1);--mute:light-dark(#5d6573,#9aa4b2);--line:light-dark(#e3e6eb,#262c35);--soft:light-dark(#f4f6f9,#171c23);--dev:light-dark(#fff,#1c232c);--scr:light-dark(#dbe6ff,#22324f);--dot:light-dark(#dde2e9,#222933);
+--red:light-dark(#e6261f,#ff5a4f);--blue:light-dark(#0a5cff,#4d8bff);--amber:light-dark(#f2a100,#ffbf3c);--green:light-dark(#00a05a,#2fd182);--teal:light-dark(#0b9fb3,#3cc8da);--orange:light-dark(#ff6a00,#ff8c3a);--mag:light-dark(#d6338a,#f05aa6);--violet:light-dark(#6d3fe0,#9a7bff);--grey:light-dark(#9aa1ab,#6f7885);--ok:light-dark(#0a8a4a,#36d07a);
+--ui:Figtree,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--ui);overflow-x:clip}
+.band{padding:clamp(22px,3.5vw,44px) max(4vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:10px;border:1.5px solid var(--ink);color:var(--ink);font:600 16px var(--ui);text-decoration:none;white-space:nowrap;background:none;cursor:pointer}.btn.main{background:var(--ink);color:var(--bg)}
+.li{position:relative;display:inline-block;flex:none;width:1.25em;height:1.25em;border-radius:22%;background:#0a66c2}
+.li::before{content:"";position:absolute;inset:20% 18% 18% 20%;background:#fff;-webkit-mask:url(linkedin.png) center/contain no-repeat;mask:url(linkedin.png) center/contain no-repeat}
+.btn .li{margin-right:9px}.r .li{margin-right:7px;vertical-align:-4px}
+.gh{display:inline-block;flex:none;width:1.25em;height:1.25em;background:light-dark(#1f2328,#f0f6fc);-webkit-mask:url(github.png) center/contain no-repeat;mask:url(github.png) center/contain no-repeat}
+.btn .gh{margin-right:9px}.r .gh{margin-right:7px;vertical-align:-4px}
+.ph-i{display:inline-block;flex:none;width:1.1em;height:1.1em;margin-right:9px;background:currentColor;-webkit-mask:url(phone.png) center/contain no-repeat;mask:url(phone.png) center/contain no-repeat}
+.btn.ghb{transition:background .15s}.btn.ghb:hover{background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.btn.lnk{transition:border-color .15s,color .15s,background .15s}.btn.lnk:hover{border-color:#0a66c2;color:light-dark(#0a66c2,#70b5f9);background:color-mix(in srgb,#0a66c2 8%,transparent)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:4px 11px;border-radius:99px;white-space:nowrap}
+.ok{color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}.wip{color:var(--blue);background:color-mix(in srgb,var(--blue) 12%,transparent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.head{padding-bottom:0}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px}
+.me{display:flex;align-items:center;gap:18px}
+.hph{flex:none;display:grid;place-items:end center;width:88px;height:88px;border-radius:50%;overflow:hidden;background:#2f5b9a;box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--green)}
+.hph svg{width:84%;height:84%;fill:rgba(255,255,255,.92)}.hph img{width:100%;height:100%;object-fit:cover}
+.head h1{font:800 clamp(34px,5vw,50px)/1.05 var(--ui);letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+.head p{margin:12px 0 0;color:var(--mute);max-width:60ch}
+.quick{display:flex;flex-wrap:wrap;gap:10px}
+.draft{font-size:13px}
+@media(max-width:520px){.hph{width:68px;height:68px}.me .pill{white-space:normal}}
+</style>
+<header class="band head"><div class="wrap">
+  <div>
+    <div class="me">
+      <!-- Your photo: keep photo.jpg in the same folder as this file -->
+      <div class="hph"><img src="photo.jpg" alt="Parth Savaliya" width="88" height="88"></div>
+      <div><h1>Parth Savaliya</h1><span class="pill ok">● Open to work · IT support, cloud, software</span></div>
+    </div>
+    <p>Computer Systems Technology – Information Systems Engineering graduate from Sheridan College, focused on IT support, networking and cloud computing. This portfolio is designed as an interactive network: select any device to explore my work, or start the guided tour.</p>
+  </div>
+  <nav class="quick" aria-label="Quick links"><a class="btn main" href="#resume">Résumé</a><a class="btn lnk" href="https://www.linkedin.com/in/parth-savaliya24/"><span class="li" aria-hidden="true"></span>LinkedIn</a><a class="btn ghb" href="https://github.com/Parth-Savaliya24"><span class="gh" aria-hidden="true"></span>GitHub</a><a class="btn" href="#contact"><span class="ph-i" aria-hidden="true"></span>Contact</a></nav>
+</div></header>
+
+<style>
+.grid{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:980px){.grid{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start}.panel{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}}
+.card{border:1px solid var(--line);border-radius:20px;background:var(--bg)}
+.map{overflow:hidden}
+.mapbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--line);font:13px var(--mono);color:var(--mute)}
+.mapbar b{color:var(--ink);font-weight:600}.live::before{content:"";display:inline-block;width:8px;height:8px;margin-right:7px;border-radius:50%;background:var(--ok)}
+.tour{min-height:40px;font-size:15px;border-color:var(--green);color:var(--green);gap:8px}.tour::before{content:"";border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.tour.on{background:var(--green);color:var(--bg)}.tour.on::before{border:0;width:9px;height:9px;background:currentColor}
+.fig{position:relative;min-height:340px;background:radial-gradient(var(--dot) 1.2px,transparent 1.7px) 0 0/22px 22px}
+#net{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cas{fill:none;stroke:var(--bg);stroke-linecap:round;stroke-linejoin:round}
+.cab{fill:none;stroke:var(--c);stroke-linecap:round;stroke-linejoin:round}.cab.wifi{stroke-dasharray:1 10}
+.dev{cursor:pointer;outline:none}
+.halo{fill:var(--c);opacity:0;transition:opacity .25s}.dev:hover .halo{opacity:.1}.dev.sel .halo{opacity:.18}.dev:focus-visible .halo{opacity:.3}
+.body{fill:var(--dev);stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round}.ol{fill:none;stroke:var(--ink);stroke-width:2.2}
+.scr{fill:var(--scr)}.acc{fill:var(--c)}.paper{fill:#fff;stroke:var(--ink);stroke-width:1.8}
+.ant{stroke:var(--ink);stroke-width:2.6;stroke-linecap:round}.tip,.port{fill:var(--ink)}.port{opacity:.8}
+.ln{stroke:var(--ink);stroke-width:2;opacity:.35;stroke-linecap:round;fill:none}.face{fill:var(--blue);opacity:.7}
+.led{fill:#22c55e}.sh{fill:var(--ink);opacity:.07}.sheet{transform:translateY(8px)}
+.dev.hit .led{animation:flash .5s steps(2) 2}@keyframes flash{50%{fill:#eafff1}}
+.nm{font:700 15px var(--ui);fill:var(--ink)}.hs{font:13px var(--mono);fill:var(--mute)}.sel-l .nm{text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:3px}
+.pb{fill:var(--c)}.pg{fill:var(--c);opacity:.22}.pe{fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.ptx{font:600 13px var(--mono);fill:var(--ink);stroke:var(--bg);stroke-width:5;paint-order:stroke}
+.hint{position:absolute;z-index:3;transform:translate(-50%,-100%);padding:6px 11px;border-radius:8px;background:var(--ink);color:var(--bg);font:600 13px var(--ui);white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .15s}
+.hint.on{opacity:1}.hint::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:var(--ink)}
+.log{list-style:none;margin:0;padding:12px 18px 14px;border-top:1px solid var(--line);font:13px/1.75 var(--mono);color:var(--mute);min-height:118px}
+.log li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.log b{color:var(--ink);font-weight:600}.log .t{opacity:.65;margin-right:10px}.log .okc{color:var(--ok);font-weight:600}
+</style>
+<main class="band"><div class="wrap grid">
+  <section class="card map" aria-label="Network map">
+    <div class="mapbar"><span><b>parth.lan</b> · 13 devices · <span class="live">all links up</span></span><button class="btn tour" type="button">Start guided tour</button></div>
+    <div class="fig"><svg id="net" role="group" aria-label="Network map. Each device opens a part of the portfolio."></svg><div class="hint" aria-hidden="true"></div></div>
+    <ol class="log" aria-live="polite"></ol>
+  </section>
+
+<style>
+.panel{padding:20px 22px 26px}
+.resp{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font:13px var(--mono);color:var(--mute);margin-bottom:8px}
+.resp i{width:8px;height:8px;border-radius:50%;background:var(--ok)}.resp b{color:var(--ok);font-weight:600}
+.panel h2{font:800 30px/1.1 var(--ui);margin:0 0 14px;letter-spacing:-.01em}
+.lead{margin:0 0 16px}
+.rows{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.r{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;padding:12px 16px;border-top:1px solid var(--line);font-size:16px;color:var(--ink);text-decoration:none}
+.r:first-child{border-top:0}.r>span{color:var(--mute)}.r>b{font-weight:600;text-align:right}a.r>b{color:var(--blue)}a.r:hover{background:var(--soft)}.blank{color:var(--mute)!important;font-style:italic;font-weight:400!important}
+.mono{font-family:var(--mono);font-size:14px}
+.ph{display:grid;place-items:end center;width:96px;height:96px;border-radius:50%;overflow:hidden;background:#2f5b9a;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--green);margin-bottom:12px}.ph svg{width:84%;height:84%;fill:rgba(255,255,255,.92)}.ph img{width:100%;height:100%;object-fit:cover}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.acts .btn{flex:1 1 150px}
+.tk{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px}
+.tk .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;font:13px var(--mono);color:var(--mute)}
+.tk h3{font-size:18px;line-height:1.25;margin:8px 0 8px}.tk p{margin:0 0 6px;font-size:15px}.tk p span{color:var(--mute);font-weight:600}
+.shot{display:grid;place-items:center;aspect-ratio:16/8;margin:4px 0 10px;border:2px dashed var(--line);border-radius:10px;background:var(--soft);color:var(--mute);font:13px var(--mono);text-align:center;padding:10px}.shot img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.tk .btn{min-height:40px;font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:6px 0 16px}.chips span{font-size:14px;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--soft)}
+.cap{font-size:13px;font-weight:600;color:var(--mute);margin:0}
+.job{padding:0 0 16px 18px;border-left:3px solid var(--red);margin-bottom:6px}
+.when{font:13px var(--mono);color:var(--mute)}.job h3,.edu h3{font-size:18px;margin:2px 0 0}.job p,.edu p{margin:0;color:var(--mute);font-size:15px}.job ul{margin:6px 0 0;padding-left:20px;font-size:15px}
+.edu{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}.edu .chips{margin:10px 0 0}
+.paper{background:#fff;color:#1a1a1a;border:1px solid #e5e7eb;border-radius:6px;padding:20px;font-size:14px;box-shadow:0 14px 28px -16px rgba(0,0,0,.35)}
+.paper .pn{display:block;font-size:20px;font-weight:800}.paper small{color:#666;font-size:13px}.paper h4{margin:14px 0 4px;padding-bottom:3px;font-size:13px;color:#e6261f;border-bottom:1px solid #eceef1}.paper p{margin:0 0 3px}
+.ports .r{font-family:var(--mono);font-size:14px}
+.gal{margin:4px 0 12px}.gmain{margin:0}.gmain img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+.gmain figcaption{font-size:13px;color:var(--mute);margin:6px 2px 8px;min-height:1.4em}
+.gthumbs{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 4px}
+.gth{flex:none;width:76px;height:44px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:var(--soft);cursor:pointer;opacity:.7;transition:opacity .15s,border-color .15s}
+.gth img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.gth:hover{opacity:1}.gth.on{border-color:var(--amber);opacity:1}.gmain img{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:3vw;background:rgba(10,12,16,.86);cursor:zoom-out}.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:86vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#fff}.lb p{margin:12px 0 0;color:#fff;font-size:15px;text-align:center}
+.gmain{position:relative}
+.gal.single .garr,.gal.single .gcount,.gal.single .gthumbs,.lb.single .garr{display:none}.gal.single .gmain img{aspect-ratio:16/9;object-position:center}
+.btn.soon{border-style:dashed;border-color:var(--grey);color:var(--mute);cursor:default}.btn.soon .gh{opacity:.6}
+.hl{background:linear-gradient(transparent 52%,color-mix(in srgb,var(--amber) 45%,transparent) 52%);color:inherit;font-weight:800;padding:0 2px}
+.client{display:inline-flex;align-items:center;gap:0;margin:0 0 10px!important;border:1.5px solid var(--amber);border-radius:99px;overflow:hidden;font-size:14px}.client span{padding:3px 10px;background:var(--amber);color:#1a1300!important;font-weight:700}.client b{padding:3px 12px;font-weight:800;color:var(--ink)}
+.garr{position:absolute;top:calc(50% - 32px);z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:rgba(20,23,28,.62);box-shadow:0 0 0 2px rgba(255,255,255,.75),0 4px 12px rgba(0,0,0,.25);color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .15s,transform .15s}
+.garr::before{content:"";width:10px;height:10px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(135deg);margin-left:4px}
+.gnext::before,.lnext::before{transform:rotate(-45deg);margin:0 4px 0 0}
+.garr:hover{background:rgba(20,23,28,.85);transform:scale(1.06)}
+.gprev{left:10px}.gnext{right:10px}
+.gcount{position:absolute;top:10px;right:10px;z-index:2;padding:3px 9px;border-radius:99px;background:rgba(20,23,28,.62);color:#fff;font:600 13px var(--mono)}
+.lb .garr{position:fixed;top:calc(50% - 22px);width:52px;height:52px;background:rgba(255,255,255,.16)}.lb .garr:hover{background:rgba(255,255,255,.3)}
+.lprev{left:2vw}.lnext{right:2vw}
+.ccap{margin:16px 0 8px}.ccap:first-of-type{margin-top:0}.cact{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}.vbtn{min-height:40px;padding:0 14px;font-size:15px}.cchips{margin:8px 0 0}
+</style>
+  <aside class="card panel" id="panel" aria-live="polite"><div id="pbody"></div></aside>
+</div></main>
+
+<div class="lb" hidden role="dialog" aria-label="Screenshot"><button class="garr lprev" type="button" aria-label="Previous screenshot"></button><figure style="margin:0"><img alt=""><p></p></figure><button class="garr lnext" type="button" aria-label="Next screenshot"></button></div>
+<style>.foot{padding-top:0;font-size:13px;color:var(--mute)}</style>
+<footer class="band foot"><div class="wrap">© 2026 Parth Savaliya · Built with HTML, CSS and SVG · Hosted on GitHub Pages</div></footer>
+
+<template id="t-visitor">
+  <p class="lead">This is you, connected over Wi-Fi. Every device on the map is one part of my portfolio. Click a device to send it a packet and read its reply.</p>
+  <div class="rows"><a class="r" href="#resume"><span>Fastest way to my résumé</span><b>Printer →</b></a><a class="r" href="#about"><span>Who am I?</span><b>parth-pc →</b></a><a class="r" href="#contact"><span>Want to talk?</span><b>Mail server →</b></a></div>
+</template>
+
+<template id="t-router">
+  <p class="lead">Every request passes through the router first, the same way traffic leaves a real office network.</p>
+  <div class="rows"><div class="r"><span>Network</span><b class="mono">parth.lan</b></div><div class="r"><span>Gateway</span><b class="mono">10.0.0.1</b></div><div class="r"><span>Status</span><b>Open to full-time IT roles</b></div><div class="r"><span>Location</span><b>Brampton, ON (GTA)</b></div><div class="r"><span>Currently studying</span><b>CompTIA Network+</b></div></div>
+</template>
+
+<template id="t-switch">
+  <p class="lead">The switch connects my servers, printer and phone. Each port leads to one part of my portfolio.</p>
+  <div class="rows ports">
+    <a class="r" href="#about"><span>Port 1 · up</span><b>parth-pc → About me</b></a>
+    <a class="r" href="#projects"><span>Port 2 · up</span><b>projects → Projects</b></a>
+    <a class="r" href="#experience"><span>Port 3 · up</span><b>jobs → Experience</b></a>
+    <a class="r" href="#skills"><span>Port 4 · up</span><b>skills → Skills</b></a>
+    <a class="r" href="#education"><span>Port 5 · up</span><b>edu → Education</b></a>
+    <a class="r" href="#certs"><span>Port 6 · up</span><b>certs → Certifications</b></a>
+    <a class="r" href="#resume"><span>Port 7 · up</span><b>printer → Résumé</b></a>
+    <a class="r" href="#phone"><span>Port 8 · PoE</span><b>voip-phone → Availability</b></a>
+  </div>
+</template>
+
+<template id="t-about">
+  <div class="ph"><img src="photo.jpg" alt="Parth Savaliya" width="96" height="96"></div>
+  <span class="pill ok">● Open to full-time IT roles in the GTA</span>
+  <p class="lead" style="margin-top:14px">I like turning problems into fixes. At Sheridan College's Parking Office I help 40–50 people a day in person, by phone and by email, and when expired permits had to be updated one by one, I wrote a Python script to do it automatically. Now a Computer Systems Technology – Information Systems Engineering graduate, I'm ready for my first full-time role in IT support, help desk, cloud or software.</p>
+  <div class="rows"><div class="r"><span>Program</span><b>Computer Systems Technology – Information Systems Engineering</b></div><div class="r"><span>Graduated</span><b>Dec 2026</b></div><div class="r"><span>Focus</span><b>IT support · Networking · Cloud</b></div><div class="r"><span>Location</span><b>Brampton, ON</b></div></div>
+  <div class="acts"><a class="btn main" href="#resume">Print my résumé</a><a class="btn" href="#contact"><span class="ph-i" aria-hidden="true"></span>Contact me</a></div>
+</template>
+
+<template id="t-projects">
+  <!-- Screenshots: put an image in an images folder and replace each <div class="shot">…</div> with <div class="shot"><img src="images/your-file.png" alt="Short description"></div>.
+       GitHub buttons: they open your GitHub profile for now; change each one to that project's repository link. Only link code you are allowed to share. -->
+  <div class="tk"><div class="hd">#INC-002 · Capstone <span class="pill wip">In progress</span></div><h3>Functional Analyzer web app</h3><p class="client"><span>Client</span><b>Sun Life</b></p>
+    <div class="gal"><figure class="gmain"><button class="garr gprev" type="button" aria-label="Previous screenshot"></button><button class="garr gnext" type="button" aria-label="Next screenshot"></button><span class="gcount">1 / 6</span><img src="images/fa-1-sign-in.jpg" alt="Landing page and admin sign-in" width="1280" height="640" loading="lazy"><figcaption>Landing page and admin sign-in</figcaption></figure>
+      <div class="gthumbs"><button class="gth on" type="button" data-src="images/fa-1-sign-in.jpg" data-cap="Landing page and admin sign-in" aria-label="Show screenshot: Landing page and admin sign-in"><img src="images/fa-1-sign-in.jpg" alt="" loading="lazy"></button><button class="gth" type="button" data-src="images/fa-2-voice-answer.jpg" data-cap="Interviewees answer by voice, with a live transcript" aria-label="Show screenshot: Interviewees answer by voice, with a live transcript"><img src="images/fa-2-voice-answer.jpg" alt="" loading="lazy"></button><button class="gth" type="button" data-src="images/fa-3-ai-analysis.jpg" data-cap="AI-drafted analysis: every statement links to its source answer and audio" aria-label="Show screenshot: AI-drafted analysis: every statement links to its source answer and audio"><img src="images/fa-3-ai-analysis.jpg" alt="" loading="lazy"></button><button class="gth" type="button" data-src="images/fa-4-follow-up.jpg" data-cap="Ask the interviewee a follow-up question" aria-label="Show screenshot: Ask the interviewee a follow-up question"><img src="images/fa-4-follow-up.jpg" alt="" loading="lazy"></button><button class="gth" type="button" data-src="images/fa-5-calendar.jpg" data-cap="Calendar with deadlines and scheduled reminders" aria-label="Show screenshot: Calendar with deadlines and scheduled reminders"><img src="images/fa-5-calendar.jpg" alt="" loading="lazy"></button><button class="gth" type="button" data-src="images/fa-6-export.jpg" data-cap="Export the approved analysis to PDF or Word" aria-label="Show screenshot: Export the approved analysis to PDF or Word"><img src="images/fa-6-export.jpg" alt="" loading="lazy"></button></div></div>
+    <p><span>What:</span> My capstone team is building the Functional Analyzer app for our client, <mark class="hl">Sun Life</mark>.</p><p><span>Features:</span> voice interviews, AI-drafted analysis with cited sources, follow-up questions, calendar reminders and export to PDF.</p><p><span>My part:</span> Admin features on the frontend with React and TypeScript, delivered in sprints.</p>
+    <span class="btn soon" aria-label="Code coming soon on GitHub"><span class="gh" aria-hidden="true"></span>Coming soon on GitHub</span></div>
+  <div class="tk"><div class="hd">#INC-001 <span class="pill ok">✓ Resolved</span></div><h3>AutoExpire: Parking Permit Automation</h3>
+    <div class="gal single"><figure class="gmain"><img src="images/autoexpire-demo.jpg" alt="AutoExpire demo: the script signs in to AIMS and works from the dashboard" width="1600" height="900" loading="lazy"><figcaption>AutoExpire demo: the script signs in to AIMS and works from the dashboard · click to enlarge</figcaption></figure><div class="gthumbs"><button class="gth on" type="button" data-src="images/autoexpire-demo.jpg" data-cap="AutoExpire demo: the script signs in to AIMS and works from the dashboard" aria-label="Show screenshot"><img src="images/autoexpire-demo.jpg" alt="" loading="lazy"></button></div></div>
+    <p><span>Problem:</span> Active permits across all campuses had to be changed to Expired one by one in AIMS, the college's parking system.</p><p><span>Fix:</span> I built a Python automation script using Playwright, a browser automation tool. It opens AIMS in Chromium, searches each permit from an Excel list, changes the status to Expired and saves it.</p><p><span>Result:</span> <mark class="hl">17,000+ permit records</mark> across all campuses updated automatically instead of by hand, with a log of every update.</p>
+    <div class="chips"><span>Python</span><span>Playwright</span><span>Chromium</span><span>Excel</span><span>AIMS</span><span>Automation</span></div>
+    <a class="btn ghb" href="https://github.com/Parth-Savaliya24"><span class="gh" aria-hidden="true"></span>View code on GitHub</a></div>
+</template>
+
+<template id="t-experience">
+  <div class="job"><div class="when">Jan 2026 – Sep 2026 · 9 mos</div><h3>Information Technology Technician</h3><p>Kinectrics · Internship · Toronto, ON · On-site</p>
+    <ul><li>Imaged and deployed Windows 10 on 75+ laptops and desktops</li>
+      <li>Set up secure VPN access for 50+ remote users (CrowdStrike, BitLocker, MFA)</li>
+      <li>Triaged 100+ tickets a month within SLAs and troubleshot hardware, software and network issues</li>
+      <li>Tracked 500+ IT assets with 100% accuracy in Lansweeper and Freshservice</li></ul></div>
+  <div class="job"><div class="when">Jan 2025 – May 2025 · 5 mos</div><h3>Full-Stack Developer Intern</h3><p>Samskrita Bharati · Internship · Mississauga, ON · Hybrid</p>
+    <ul><li>Built responsive, user-friendly web applications and integrated third-party APIs</li>
+      <li>Managed the website's domain and hosting, and worked with AWS</li>
+      <li>Planned project architecture, chose technologies and used Git for version control</li></ul></div>
+  <div class="job"><div class="when">Sep 2026 – Present</div><h3>Parking Counter Staff</h3><p>Sheridan College · Contract part-time · Toronto, ON · On-site</p>
+    <ul><li>Process parking permits, refunds and citation payments with high accuracy</li>
+      <li>Generate daily financial reports and reconcile revenue with the Finance department</li>
+      <li>Screen first-level citation appeals and handle sensitive personal and financial data confidentially</li>
+      <li>Built a Python and Playwright script that updated 17,000+ permit records in AIMS automatically</li></ul></div>
+</template>
+
+<template id="t-skills">
+  <p class="cap">IT support &amp; networking</p><div class="chips"><span>DNS</span><span>TCP/IP &amp; ports</span><span>Windows Server</span><span>Exchange</span><span>Remote support tools</span><span>VoIP phones</span><span>PC &amp; printer care</span><span>Android &amp; iOS</span><span>Windows imaging &amp; deployment</span><span>Ticketing with SLAs</span></div>
+  <p class="cap">Security</p><div class="chips"><span>VPN</span><span>CrowdStrike</span><span>BitLocker</span><span>MFA</span></div>
+  <p class="cap">IT service &amp; asset tools</p><div class="chips"><span>Lansweeper</span><span>Freshservice</span></div>
+  <p class="cap">Programming</p><div class="chips"><span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span><span>HTML &amp; CSS</span></div>
+  <p class="cap">Frameworks &amp; tools</p><div class="chips"><span>React</span><span>TypeScript</span><span>Angular</span><span>Spring Boot</span><span>Git</span></div>
+  <p class="cap">Cloud &amp; systems</p><div class="chips"><span>AWS</span><span>Linux</span><span>Databases</span></div>
+  <p class="cap">Office &amp; people</p><div class="chips"><span>Excel</span><span>Customer service</span><span>Scheduling</span><span>Data entry</span></div>
+</template>
+
+<template id="t-education">
+  <div class="edu"><div class="when">Sept 2023 – Dec 2026</div><h3>Computer Systems Technology – Information Systems Engineering</h3><p>Sheridan College, Davis Campus, Brampton</p></div>
+  <div class="rows"><a class="r" href="#certs"><span>Certifications</span><b>See the certs server →</b></a></div>
+</template>
+
+<template id="t-certs">
+  <!-- Add each new certificate as another <div class="edu"> block -->
+  <p class="cap ccap">In progress</p>
+  <div class="edu"><span class="pill wip">In progress</span><h3>CompTIA Network+</h3><p>Industry certification for networking, troubleshooting and security basics</p>
+    <div class="chips"><span>Networking concepts</span><span>Routing &amp; switching</span><span>Subnetting</span><span>Wireless</span><span>Network security</span><span>Troubleshooting</span></div></div>
+  <p class="cap ccap">Earned</p>
+  <div class="edu"><div class="when">Cisco · Dec 2024</div><h3>Ethical Hacker</h3>
+    <div class="chips cchips"><span>Offensive security</span><span>Penetration testing</span><span>Vulnerability assessment</span><span>Scoping and reporting</span></div>
+    <div class="cact"><span class="pill ok">✓ Earned</span><a class="btn vbtn" href="https://www.credly.com/badges/149578d9-f7ae-4fb4-ab41-772c9e7da123">Verify on Credly</a></div></div>
+  <div class="edu"><div class="when">AttackIQ · Nov 2024</div><h3>Introduction to EASY Framework for Threat Intelligence</h3>
+    <div class="chips cchips"><span>Cyber threat intelligence (CTI)</span><span>Cybersecurity</span><span>Intelligence requirements</span><span>Collection planning</span></div>
+    <div class="cact"><span class="pill ok">✓ Earned</span><a class="btn vbtn" href="https://www.credly.com/badges/f2a5e1a2-fa01-436f-b5e5-e871612914af">Verify on Credly</a></div></div>
+  <div class="edu"><div class="when">Cisco · Oct 2024</div><h3>Network Defense</h3>
+    <div class="chips cchips"><span>Network monitoring</span><span>Security alerts</span><span>Log analysis</span><span>Defense in depth</span><span>Incident response</span></div>
+    <div class="cact"><span class="pill ok">✓ Earned</span><a class="btn vbtn" href="https://www.credly.com/badges/edb0701a-38f0-45f5-853a-939145e14da6">Verify on Credly</a></div></div>
+  <div class="edu"><div class="when">Cisco · Oct 2024</div><h3>Networking Basics</h3>
+    <div class="chips cchips"><span>Network devices and media</span><span>IPv4 addressing</span><span>Application services</span><span>Wireless router setup</span><span>Cisco Packet Tracer</span></div>
+    <div class="cact"><span class="pill ok">✓ Earned</span><a class="btn vbtn" href="https://www.credly.com/badges/88ea50c8-5753-4b67-9090-c5945ed27fbf">Verify on Credly</a></div></div>
+</template>
+
+<template id="t-resume">
+  <div class="paper">
+    <b class="pn">Parth Savaliya</b><small>Brampton, ON · savalpar24@gmail.com</small>
+    <h4>Education</h4><p>Computer Systems Technology – Information Systems Engineering, Sheridan College · Sept 2023 – Dec 2026</p>
+    <h4>Experience</h4><p>Information Technology Technician (Internship), Kinectrics · Jan 2026 – Sep 2026</p><p>Full-Stack Developer Intern, Samskrita Bharati · Jan 2025 – May 2025</p><p>Parking Counter Staff, Sheridan College · Sep 2026 – Present</p>
+    <h4>Skills</h4><p>Python, Java, SQL, JavaScript, React, TypeScript, AWS, Linux, Windows Server, DNS, TCP/IP</p>
+    <h4>Certifications</h4><p>Cisco: Ethical Hacker, Network Defense, Networking Basics</p><p>AttackIQ: Introduction to EASY Framework for Threat Intelligence</p><p>CompTIA Network+ (in progress)</p>
+  </div>
+  <!-- Hidden until resume.pdf is added. To show it: put resume.pdf next to this page and remove the comment marks around the next line.
+  <div class="acts"><a class="btn main" href="resume.pdf">Open full résumé (PDF)</a></div> -->
+</template>
+
+<template id="t-contact">
+  <p class="lead">Hiring for IT support, help desk, cloud or a junior developer role? Send me a message.</p>
+  <div class="rows"><a class="r" href="mailto:savalpar24@gmail.com"><span>Email</span><b>savalpar24@gmail.com</b></a><div class="r"><span>Location</span><b>Brampton, ON</b></div></div>
+  <div class="acts"><button class="btn main" type="button" data-copy="savalpar24@gmail.com">Copy email address</button><a class="btn" href="mailto:savalpar24@gmail.com?subject=IT%20role%20opportunity">Open my mail app</a></div>
+</template>
+
+<template id="t-phone">
+  <p class="lead">Ready to start my career in IT. Here's what to know if you're hiring.</p>
+  <div class="rows"><div class="r"><span>Status</span><b>Open to work</b></div><div class="r"><span>Job type</span><b>Full-time</b></div><div class="r"><span>Work mode</span><b>On-site · Hybrid · Remote</b></div><div class="r"><span>Roles</span><b>IT support · Help desk · Cloud · Software</b></div><div class="r"><span>Location</span><b>Brampton, ON (GTA)</b></div><div class="r"><span>Graduated</span><b>Dec 2026</b></div></div>
+  <div class="acts"><a class="btn main" href="#contact"><span class="ph-i" aria-hidden="true"></span>Contact me</a><a class="btn lnk" href="https://www.linkedin.com/in/parth-savaliya24/"><span class="li" aria-hidden="true"></span>LinkedIn</a></div>
+</template>
+
+<template id="t-internet">
+  <p class="lead">My profiles out on the internet.</p>
+  <div class="rows"><a class="r" href="https://www.linkedin.com/in/parth-savaliya24/"><span><span class="li" aria-hidden="true"></span>LinkedIn</span><b>linkedin.com/in/parth-savaliya24</b></a><a class="r" href="https://github.com/Parth-Savaliya24"><span><span class="gh" aria-hidden="true"></span>GitHub</span><b>github.com/Parth-Savaliya24</b></a></div>
+</template>
+
+<script>
+{
+  const N={
+    visitor:{name:'You',host:'you are here',fq:'your laptop',type:'laptop',c:'var(--grey)',title:'Your laptop',req:'HELLO'},
+    router:{name:'Router',host:'10.0.0.1',fq:'gateway.parth.lan',type:'router',c:'var(--ink)',title:'Router',req:'PING gateway'},
+    switch:{name:'Switch',host:'10.0.0.2',fq:'switch.parth.lan',type:'switch',c:'var(--ink)',title:'Switch ports',req:'SHOW ports'},
+    internet:{name:'Links',host:'GitHub\nLinkedIn',fq:'internet',type:'cloud',c:'var(--blue)',title:'LinkedIn & GitHub',req:'GET /links'},
+    contact:{name:'Contact',host:'mail',fq:'mail.parth.lan',type:'mail',c:'var(--mag)',title:'Contact',req:'SMTP HELO'},
+    phone:{name:'Availability',host:'voip-phone',fq:'voip-phone.parth.lan',type:'phone',c:'var(--mag)',title:'Availability',req:'GET /availability'},
+    resume:{name:'Résumé',host:'printer',fq:'printer.parth.lan',type:'printer',c:'var(--ink)',title:'Résumé',req:'PRINT resume.pdf'},
+    about:{name:'About me',host:'parth-pc',fq:'parth-pc.parth.lan',type:'pc',c:'var(--green)',title:'Parth Savaliya',req:'GET /about'},
+    projects:{name:'Projects',host:'projects',fq:'projects.parth.lan',type:'server',c:'var(--amber)',title:'Projects',req:'GET /projects'},
+    experience:{name:'Experience',host:'jobs',fq:'jobs.parth.lan',type:'server',c:'var(--red)',title:'Experience',req:'GET /experience'},
+    skills:{name:'Skills',host:'skills',fq:'skills.parth.lan',type:'server',c:'var(--teal)',title:'Skills',req:'GET /skills'},
+    education:{name:'Education',host:'edu',fq:'edu.parth.lan',type:'server',c:'var(--orange)',title:'Education',req:'GET /education'},
+    certs:{name:'Certifications',host:'certs',fq:'certs.parth.lan',type:'server',c:'var(--violet)',title:'Certifications',req:'GET /certs'}
+  };
+  const CAB={wifi:['router','var(--grey)',4],trunk:['switch','var(--ink)',9],up:['internet','var(--blue)',6],mail:['contact','var(--mag)',6],voip:['phone','var(--mag)',5],prn:['resume','var(--ink)',5],
+    about:['about','var(--green)',6],projects:['projects','var(--amber)',6],experience:['experience','var(--red)',6],skills:['skills','var(--teal)',6],education:['education','var(--orange)',6],certs:['certs','var(--violet)',6]};
+  const ROUTE={visitor:[],router:['wifi'],switch:['wifi','trunk'],internet:['wifi','up'],contact:['wifi','mail'],phone:['wifi','trunk','voip'],resume:['wifi','trunk','prn']};
+  for(const id of ['about','projects','experience','skills','education','certs'])ROUTE[id]=['wifi','trunk',id];
+  const TOUR=['about','projects','experience','skills','education','certs','resume','internet','phone'];
+  const led=(x,y,r)=>`<circle class="led" cx="${x}" cy="${y}" r="${r}"/>`;
+  const SH={
+    laptop:[21,30,`<rect x="-32" y="-30" width="64" height="40" rx="5" class="body"/><rect x="-26" y="-24" width="52" height="28" rx="2" class="scr"/><path d="M-40 12h80l-6 9h-68z" class="body"/>`],
+    router:[16,40,`<path d="M-22-12-28-38M22-12 28-38" class="ant"/><circle cx="-28" cy="-38" r="3.2" class="tip"/><circle cx="28" cy="-38" r="3.2" class="tip"/><rect x="-38" y="-14" width="76" height="30" rx="9" class="body"/>${[-18,-6,6,18].map(x=>led(x,1,3)).join('')}`],
+    switch:[28,28,`<rect x="-48" y="-28" width="96" height="56" rx="8" class="body"/>${[0,1,2,3,4,5].map(i=>`<rect x="${-39+i*13}" y="-16" width="9" height="8" rx="1" class="port"/><rect x="${-39+i*13}" y="-3" width="9" height="8" rx="1" class="port"/>`+led(-34.5+i*13,15,1.8)).join('')}`],
+    server:[36,36,`<rect x="-24" y="-36" width="48" height="72" rx="7" class="body"/><rect x="-24" y="-36" width="9" height="72" rx="4" class="acc"/><rect x="-24" y="-36" width="48" height="72" rx="7" class="ol"/><path d="M-15-12H24M-15 12H24M-8-24h12M-8 0h12M-8 24h12" class="ln"/>${led(14,-24,2.8)+led(14,0,2.8)+led(14,24,2.8)}`],
+    pc:[29,38,`<rect x="-36" y="-38" width="72" height="50" rx="6" class="body"/><rect x="-30" y="-32" width="60" height="38" rx="3" class="scr"/><circle cx="0" cy="-17" r="7.5" class="face"/><path d="M-14 6c1-9 6-13.5 14-13.5S13 -3 14 6z" class="face"/><path d="M-6 12h12l4 12h-20z" class="body"/><rect x="-18" y="24" width="36" height="5" rx="2.5" class="body"/>${led(30,9,1.8)}`],
+    printer:[24,38,`<rect x="-22" y="-38" width="44" height="24" rx="2" class="paper"/><path d="M-15-31h30M-15-25h22" class="ln"/><rect x="-36" y="-16" width="72" height="30" rx="8" class="body"/><path d="M-24 8h48" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/><g clip-path="url(#slot)"><g class="sheet"><rect x="-20" y="-24" width="40" height="34" rx="1.5" class="paper"/><path d="M-13-16h26M-13-10h20M-13-4h24M-13 2h16" class="ln"/></g></g>${led(26,-6,2.8)}`],
+    mail:[26,26,`<rect x="-32" y="-26" width="64" height="52" rx="9" class="body"/><rect x="-20" y="-14" width="40" height="28" rx="3" class="acc"/><path d="M-20-12 0 3 20-12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>${led(24,-18,2.4)}`],
+    phone:[22,22,`<rect x="-34" y="-14" width="68" height="36" rx="8" class="body"/><path d="M-30-22h12a4 4 0 0 1 4 4v34a4 4 0 0 1-4 4h-12a4 4 0 0 1-4-4v-34a4 4 0 0 1 4-4z" class="body"/><rect x="-8" y="-8" width="36" height="12" rx="2" class="scr"/>${[0,10,20].map(x=>`<circle cx="${x}" cy="10" r="2.2" class="port"/><circle cx="${x}" cy="16.5" r="2.2" class="port"/>`).join('')}<rect x="-8" y="-8" width="8" height="12" rx="2" class="acc"/>`],
+    cloud:[20,38,`<path transform="translate(-43 -52) scale(3.6)" d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" class="body" style="stroke-width:.62"/><path d="M-9-10-15-4-9 2M9-10 15-4 9 2" fill="none" stroke="var(--c)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>`]
+  };
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+  const r1=n=>Math.round(n*10)/10;
+  const wait=ms=>new Promise(r=>setTimeout(r,ms));
+
+  function layout(W){
+    const o={pos:{},cab:{},lab:{}};
+    if(W>=640){
+      const k=Math.min(1,W/820),s=Math.max(.8,k),ox=Math.max(0,(W-820)/2),P=(x,y)=>[x*k+ox,y*k];
+      o.s=s;o.H=Math.round(640*k+12);
+      Object.assign(o.pos,{visitor:P(70,320),router:P(230,320),internet:P(230,110),contact:P(230,530),switch:P(420,320),resume:P(420,530),phone:P(420,110),
+        about:P(640,70),projects:P(640,170),experience:P(640,270),skills:P(640,370),education:P(640,470),certs:P(640,570)});
+      const p=o.pos,[rx,ry]=p.router,[sx,sy]=p.switch,ex=sx+44*s,tx=640*k+ox-20*s,a=20*k;
+      const fan=(off,lxD,id,dir)=>{const ty=p[id][1],py=sy+off*s,lx=lxD*k+ox,pts=[[ex,py],[lx-a,py],[lx,py+dir*a]];
+        const rem=dir<0?(py-a-ty):(ty-py-a),b=Math.min(30*k,rem);if(rem>b+.5)pts.push([lx,ty-dir*b]);pts.push([lx+b,ty],[tx,ty]);return pts};
+      Object.assign(o.cab,{wifi:[[p.visitor[0]+42*s,ry],[rx-40*s,ry]],trunk:[[rx+36*s,ry],[sx-46*s,sy]],up:[[rx,ry-38*s],[rx,p.internet[1]+22*s]],mail:[[rx,ry+16*s],[rx,p.contact[1]-26*s]],
+        voip:[[sx,sy-26*s],[sx,p.phone[1]+22*s]],prn:[[sx,sy+26*s],[sx,p.resume[1]-36*s]],
+        about:fan(-25,500,'about',-1),projects:fan(-15,520,'projects',-1),experience:fan(-5,540,'experience',-1),
+        skills:fan(5,540,'skills',1),education:fan(15,520,'education',1),certs:fan(25,500,'certs',1)});
+      const L=(id,dx,dy,an,py)=>{const[x,y]=p[id];o.lab[id]={x:x+dx*s,y:y+dy*s+py,a:an}};
+      L('visitor',0,22,'middle',18);L('router',-40,-14,'end',-26);L('internet',-46,0,'end',-4);L('contact',40,0,'start',-4);
+      L('switch',-54,0,'end',26);L('resume',0,24,'middle',32);L('phone',0,-22,'middle',-32);
+      for(const id of ['projects','experience','skills','education','certs'])L(id,34,0,'start',-4);
+      L('about',46,-8,'start',-4);
+    }else{
+      const s=.85,cx=W/2,Lx=Math.max(58,W*.17),Rx=W-Lx,colL=Math.max(100,W*.3),colR=W-colL,rows=[490,610,730];
+      o.s=s;o.H=812;
+      Object.assign(o.pos,{visitor:[cx,52],router:[cx,170],internet:[Lx,170],contact:[Rx,170],switch:[cx,300],resume:[Lx,300],phone:[Rx,300]});
+      const left=['about','projects','experience'],right=['skills','education','certs'];
+      left.forEach((id,i)=>{o.pos[id]=[colL,rows[i]]});right.forEach((id,i)=>{o.pos[id]=[colR,rows[i]]});
+      const side=(i,dir,id)=>{const px=cx+dir*(12+13*i),li=dir<0?colL-56-10*i:colR+56+10*i,y=rows[i];
+        return [[px,318],[px,336],[li,336+Math.abs(px-li)],[li,y],[dir<0?colL-20:colR+20,y]]};
+      Object.assign(o.cab,{wifi:[[cx,74],[cx,134]],up:[[cx-32,170],[Lx+34,170]],mail:[[cx+32,170],[Rx-28,170]],trunk:[[cx,186],[cx,276]],
+        prn:[[cx-41,300],[Lx+30,300]],voip:[[cx+41,300],[Rx-28,300]]});
+      left.forEach((id,i)=>{o.cab[id]=side(i,-1,id)});right.forEach((id,i)=>{o.cab[id]=side(i,1,id)});
+      o.lab={visitor:{x:cx+40,y:48,a:'start'},router:{x:cx+16,y:202,a:'start'},internet:{x:Math.max(10,Lx-42),y:206,a:'start'},contact:{x:W-10,y:206,a:'end'},
+        switch:{x:cx+16,y:250,a:'start'},resume:{x:Lx,y:352,a:'middle'},phone:{x:Rx,y:338,a:'middle'}};
+      for(const id of [...left,...right]){const[x,y]=o.pos[id];o.lab[id]={x,y:y+31+18,a:'middle'}}
+    }
+    return o;
+  }
+
+  const fig=document.querySelector('.fig'),svg=document.getElementById('net'),pbody=document.getElementById('pbody'),panel=document.getElementById('panel');
+  const logEl=document.querySelector('.log'),hint=document.querySelector('.hint'),tourBtn=document.querySelector('.tour');
+  const still=matchMedia('(prefers-reduced-motion: reduce)');
+  let G=null,sel='about',lastW=0,token=0,booted=false,touring=false;
+
+  function draw(){
+    const W=Math.round(fig.clientWidth);if(!W||W===lastW)return;lastW=W;token++;
+    G=layout(W);fig.style.height=G.H+'px';svg.setAttribute('viewBox',`0 0 ${W} ${G.H}`);
+    const pts=a=>'M'+a.map(p=>p.map(r1).join(' ')).join('L');
+    let h='<defs><clipPath id="slot"><rect x="-30" y="9" width="60" height="70"/></clipPath><clipPath id="scrc"><rect x="-30" y="-32" width="60" height="38" rx="3"/></clipPath></defs>';
+    for(const id in CAB){const[,c,w]=CAB[id],d=pts(G.cab[id]),cls=id==='wifi'?' wifi':'';h+=`<path class="cas${cls}" data-c="${id}" d="${d}" style="stroke-width:${w+5}px"/><path class="cab${cls}" data-c="${id}" d="${d}" style="--c:${c};stroke-width:${w}px"/>`}
+    for(const id in N){const[x,y]=G.pos[id],n=N[id],[b,,shape]=SH[n.type];
+      h+=`<g class="dev${id===sel?' sel':''}" data-id="${id}" tabindex="0" role="button" aria-label="Open ${esc(n.name)}" transform="translate(${r1(x)} ${r1(y)}) scale(${G.s})" style="--c:${n.c}"><circle r="56" class="halo"/><ellipse cy="${b+7}" rx="38" ry="6" class="sh"/>${shape}</g>`}
+    for(const id in N){const l=G.lab[id],n=N[id];
+      h+=`<text class="lab${id===sel?' sel-l':''}" data-l="${id}" text-anchor="${l.a}" style="--c:${n.c}" aria-hidden="true"><tspan class="nm" x="${r1(l.x)}" y="${r1(l.y)}">${esc(n.name)}</tspan>${n.host.split('\n').map(t=>`<tspan class="hs" x="${r1(l.x)}" dy="17">${esc(t)}</tspan>`).join('')}</text>`}
+    h+=`<g id="pkt" opacity="0" style="--c:var(--blue)"><circle r="17" class="pg"/><rect x="-13" y="-9" width="26" height="18" rx="4" class="pb"/><path d="M-8-4 0 2 8-4" class="pe"/><text class="ptx" y="-22" text-anchor="middle"></text></g>`;
+    svg.innerHTML=h;
+    if(!booted){booted=true;boot()}
+  }
+
+  function markSel(){
+    svg.querySelectorAll('.dev').forEach(g=>g.classList.toggle('sel',g.dataset.id===sel));
+    svg.querySelectorAll('.lab').forEach(t=>t.classList.toggle('sel-l',t.dataset.l===sel));
+  }
+  function flash(id){const g=svg.querySelector(`.dev[data-id="${id}"]`);if(!g)return;g.classList.remove('hit');requestAnimationFrame(()=>g.classList.add('hit'));setTimeout(()=>g.classList.remove('hit'),1100)}
+  function printSheet(){
+    const sh=svg.querySelector('.dev[data-id="resume"] .sheet');if(!sh||still.matches)return Promise.resolve();
+    sh.getAnimations().forEach(a=>a.cancel());
+    return sh.animate([{transform:'translateY(-30px)'},{transform:'translateY(22px)'}],{duration:900,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'}).finished.catch(()=>{});
+  }
+
+  const clock=()=>new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  function log(html){const li=document.createElement('li');li.innerHTML=`<span class="t">${clock()}</span>${html}`;logEl.prepend(li);while(logEl.children.length>4)logEl.lastChild.remove()}
+
+  function show(id){
+    const n=N[id],msTime=8+Math.floor(Math.random()*16);
+    pbody.innerHTML=`<div class="resp"><i></i><b>200 OK</b><span>from ${esc(n.fq)}${ROUTE[id].length?' · '+msTime+' ms':''}</span></div><h2>${esc(n.title)}</h2>`;
+    pbody.append(document.getElementById('t-'+id).content.cloneNode(true));
+    panel.scrollTop=0;
+    if(!still.matches)pbody.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'});
+    return msTime;
+  }
+
+  function devAt(p){for(const id in G.pos){const q=G.pos[id];if(q[0]===p[0]&&q[1]===p[1])return id}return null}
+  function pathFor(id){
+    const pts=[G.pos.visitor],marks=[];
+    for(const c of ROUTE[id]){pts.push(...G.cab[c]);pts.push(G.pos[CAB[c][0]]);marks.push(pts.length-1)}
+    const cum=[0];for(let i=1;i<pts.length;i++)cum.push(cum[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
+    return {pts,cum,marks};
+  }
+  function travel(P,back,color,text,dur,tok){
+    return new Promise(res=>{
+      const pk=svg.querySelector('#pkt');if(!pk)return res(false);
+      pk.style.setProperty('--c',color);pk.querySelector('text').textContent=text;pk.setAttribute('opacity','1');
+      const total=P.cum[P.cum.length-1],t0=performance.now();
+      const hits=P.marks.map(i=>({d:back?total-P.cum[i]:P.cum[i],id:devAt(P.pts[i]),done:false}));
+      if(back)hits.push({d:total,id:'visitor',done:false});
+      const step=now=>{
+        if(tok!==token){pk.setAttribute('opacity','0');return res(false)}
+        const t=Math.min(1,(now-t0)/dur),e=t<.5?2*t*t:1-(-2*t+2)**2/2,d=e*total;
+        for(const h of hits)if(!h.done&&d>=h.d-.5){h.done=true;flash(h.id)}
+        const dd=back?total-d:d;let i=1;while(i<P.cum.length-1&&P.cum[i]<dd)i++;
+        const a=P.pts[i-1],b=P.pts[i],seg=(P.cum[i]-P.cum[i-1])||1,f=Math.max(0,Math.min(1,(dd-P.cum[i-1])/seg));
+        pk.setAttribute('transform',`translate(${r1(a[0]+(b[0]-a[0])*f)} ${r1(a[1]+(b[1]-a[1])*f)})`);
+        if(t<1)requestAnimationFrame(step);else res(true);
+      };
+      requestAnimationFrame(step);
+    });
+  }
+
+  async function select(id,user){
+    if(!N[id])return;const tok=++token;sel=id;markSel();
+    const path=['visitor',...ROUTE[id].map(c=>CAB[c][0])].join(' → ');
+    if(still.matches||!ROUTE[id].length||!G){const t=show(id);log(ROUTE[id].length?`<b>${esc(path)}</b> ${esc(N[id].req)} · <span class="okc">200 OK</span> ${t} ms`:`<b>you</b> are here · Wi-Fi connected`);return}
+    flash('visitor');
+    const P=pathFor(id),total=P.cum[P.cum.length-1];
+    log(`<b>${esc(path)}</b> ${esc(N[id].req)}`);
+    if(!await travel(P,false,N[id].c,N[id].req,Math.max(520,Math.min(1200,total/.7)),tok))return;
+    if(id==='resume'){const pk=svg.querySelector('#pkt');if(pk)pk.setAttribute('opacity','0');log('<b>printer</b> printing resume.pdf …');await printSheet();if(tok!==token)return}
+    const t=show(id);log(`<b>${esc(N[id].host)} → you</b> <span class="okc">200 OK</span> · ${t} ms`);
+    if(user&&innerWidth<980){const r=panel.getBoundingClientRect();if(r.top>innerHeight*.55)panel.scrollIntoView({behavior:'smooth',block:'start'})}
+    await travel(P,true,'var(--ok)','200 OK',Math.max(380,Math.min(800,total/1.3)),tok);
+    const pk=svg.querySelector('#pkt');if(pk&&tok===token)pk.setAttribute('opacity','0');
+  }
+
+  function stopTour(){touring=false;tourBtn.classList.remove('on');tourBtn.textContent='Start guided tour'}
+  async function runTour(){
+    touring=true;tourBtn.classList.add('on');log('<b>tour</b> visiting every device');
+    for(let i=0;i<TOUR.length&&touring;i++){
+      tourBtn.textContent=`Stop tour · ${i+1}/${TOUR.length}`;
+      await select(TOUR[i],false);
+      if(!touring)break;await wait(still.matches?2600:1700);
+    }
+    if(touring)log('<b>tour</b> finished · thanks for visiting');
+    stopTour();
+  }
+  tourBtn.addEventListener('click',()=>{if(touring){stopTour();token++}else runTour()});
+
+  function boot(){
+    if(still.matches){select(sel,false);return}
+    svg.querySelectorAll('.cab:not(.wifi),.cas:not(.wifi)').forEach(p=>{const len=p.getTotalLength(),i=Object.keys(CAB).indexOf(p.dataset.c);
+      p.animate([{strokeDasharray:`${len} ${len}`,strokeDashoffset:len},{strokeDasharray:`${len} ${len}`,strokeDashoffset:0}],{duration:650,delay:120+i*60,easing:'cubic-bezier(.3,.7,.2,1)',fill:'backwards'})});
+    svg.querySelectorAll('.wifi,.dev,.lab').forEach((el,i)=>el.animate([{opacity:0},{opacity:1}],{duration:400,delay:80+(i%13)*40,fill:'backwards'}));
+    setTimeout(()=>{if(!touring)select(sel,false)},1100);
+  }
+
+  const go=id=>{if(touring)stopTour();if(location.hash.slice(1)===id)select(id,true);else location.hash=id};
+  svg.addEventListener('click',e=>{const g=e.target.closest('.dev');if(g)go(g.dataset.id)});
+  svg.addEventListener('keydown',e=>{const g=e.target.closest('.dev');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(g.dataset.id)}});
+  svg.addEventListener('pointerover',e=>{
+    const g=e.target.closest('.dev');if(!g||e.pointerType!=='mouse'||!G)return;
+    const id=g.dataset.id,[x,y]=G.pos[id],top=SH[N[id].type][1]*G.s;
+    hint.textContent=id==='visitor'?'This is you':`Click to open ${N[id].title==='Parth Savaliya'?'About me':N[id].title}`;
+    hint.style.left=x+'px';hint.style.top=(y-top-12)+'px';hint.classList.add('on');
+  });
+  svg.addEventListener('pointerout',e=>{const g=e.target.closest('.dev');if(g&&!g.contains(e.relatedTarget))hint.classList.remove('on')});
+  addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(N[id]){if(touring)stopTour();select(id,true)}});
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-copy]');if(!b)return;
+    b.dataset.label=b.dataset.label||b.textContent;
+    const done=m=>{b.textContent=m;setTimeout(()=>{b.textContent=b.dataset.label},1800)};
+    try{navigator.clipboard.writeText(b.dataset.copy).then(()=>done('Copied ✓'),()=>done('Copy blocked: select the address'))}catch(err){done('Copy blocked: select the address')}
+  });
+
+  const lb=document.querySelector('.lb'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('p');let lbGal=null;
+  const shotIndex=g=>[...g.querySelectorAll('.gth')].findIndex(b=>b.classList.contains('on'));
+  function showShot(g,i){
+    const th=[...g.querySelectorAll('.gth')],n=th.length;i=(i+n)%n;const t=th[i],im=g.querySelector('.gmain img');
+    im.src=t.dataset.src;im.alt=t.dataset.cap;g.querySelector('figcaption').textContent=t.dataset.cap;const gc=g.querySelector('.gcount');if(gc)gc.textContent=`${i+1} / ${n}`;
+    th.forEach(b=>b.classList.toggle('on',b===t));t.scrollIntoView({block:'nearest',inline:'nearest'});
+    if(lbGal===g&&!lb.hidden){lbImg.src=t.dataset.src;lbImg.alt=t.dataset.cap;lbCap.textContent=n>1?`${t.dataset.cap} · ${i+1} / ${n}`:t.dataset.cap}
+  }
+  pbody.addEventListener('click',e=>{
+    const g=e.target.closest('.gal');if(!g)return;
+    const t=e.target.closest('.gth');if(t){showShot(g,[...g.querySelectorAll('.gth')].indexOf(t));return}
+    if(e.target.closest('.gprev')){showShot(g,shotIndex(g)-1);return}
+    if(e.target.closest('.gnext')){showShot(g,shotIndex(g)+1);return}
+    if(e.target.closest('.gmain img')){lbGal=g;lb.classList.toggle('single',g.classList.contains('single'));lb.hidden=false;showShot(g,shotIndex(g))}
+  });
+  lb.addEventListener('click',e=>{if(e.target.closest('.lprev'))showShot(lbGal,shotIndex(lbGal)-1);else if(e.target.closest('.lnext'))showShot(lbGal,shotIndex(lbGal)+1);else lb.hidden=true});
+  addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;else if(e.key==='ArrowLeft')showShot(lbGal,shotIndex(lbGal)-1);else if(e.key==='ArrowRight')showShot(lbGal,shotIndex(lbGal)+1)});
+  const first=location.hash.slice(1);if(N[first])sel=first;
+  show(sel);log('<b>parth.lan</b> network up · 13 devices online');
+  const ro=new ResizeObserver(draw);ro.observe(fig);
+}
+</script>
+</body>
+</html>
