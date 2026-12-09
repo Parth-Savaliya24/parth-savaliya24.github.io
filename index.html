@@ -129,6 +129,7 @@ a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:
 .edu{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}.edu .chips{margin:10px 0 0}
 .paper{background:#fff;color:#1a1a1a;border:1px solid #e5e7eb;border-radius:6px;padding:20px;font-size:14px;box-shadow:0 14px 28px -16px rgba(0,0,0,.35)}
 .paper .pn{display:block;font-size:20px;font-weight:800}.paper small{color:#666;font-size:13px}.paper h4{margin:14px 0 4px;padding-bottom:3px;font-size:13px;color:#e6261f;border-bottom:1px solid #eceef1}.paper p{margin:0 0 3px}
+.rdoc{margin:0;padding:0;overflow:hidden;cursor:zoom-in}.rdoc img{display:block;width:100%;height:auto}.rcap{font-size:13px;color:var(--mute);margin:6px 2px 0}
 .ports .r{font-family:var(--mono);font-size:14px}
 .gal{margin:4px 0 12px}.gmain{margin:0}.gmain img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
 .gmain figcaption{font-size:13px;color:var(--mute);margin:6px 2px 8px;min-height:1.4em}
@@ -259,13 +260,8 @@ a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:
 </template>
 
 <template id="t-resume">
-  <div class="paper">
-    <b class="pn">Parth Savaliya</b><small>Brampton, ON · savalpar24@gmail.com</small>
-    <h4>Education</h4><p>Computer Systems Technology – Information Systems Engineering, Sheridan College · Sept 2023 – Dec 2026</p>
-    <h4>Experience</h4><p>Information Technology Technician (Internship), Kinectrics · Jan 2026 – Sep 2026</p><p>Full-Stack Developer Intern, Samskrita Bharati · Jan 2025 – May 2025</p><p>Parking Counter Staff, Sheridan College · Sep 2026 – Present</p>
-    <h4>Skills</h4><p>Python, Java, SQL, JavaScript, React, TypeScript, AWS, Linux, Windows Server, DNS, TCP/IP</p>
-    <h4>Certifications</h4><p>Cisco: Ethical Hacker, Network Defense, Networking Basics</p><p>AttackIQ: Introduction to EASY Framework for Threat Intelligence</p><p>CompTIA Network+ (in progress)</p>
-  </div>
+  <figure class="paper rdoc"><img src="images/resume.png" alt="Parth Savaliya's résumé" width="1275" height="1650" loading="lazy"></figure>
+  <p class="rcap">Click the page to zoom in</p>
   <div class="acts"><a class="btn main" href="Parth_Savaliya_Resume.pdf" target="_blank" rel="noopener">Open full résumé (PDF)</a></div>
 </template>
 
@@ -494,6 +490,7 @@ a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:
     if(lbGal===g&&!lb.hidden){lbImg.src=t.dataset.src;lbImg.alt=t.dataset.cap;lbCap.textContent=n>1?`${t.dataset.cap} · ${i+1} / ${n}`:t.dataset.cap}
   }
   pbody.addEventListener('click',e=>{
+    const rd=e.target.closest('.rdoc img');if(rd){lbGal=null;lb.classList.add('single');lbImg.src=rd.src;lbImg.alt=rd.alt;lbCap.textContent=rd.alt;lb.hidden=false;return}
     const g=e.target.closest('.gal');if(!g)return;
     const t=e.target.closest('.gth');if(t){showShot(g,[...g.querySelectorAll('.gth')].indexOf(t));return}
     if(e.target.closest('.gprev')){showShot(g,shotIndex(g)-1);return}
@@ -501,7 +498,7 @@ a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:
     if(e.target.closest('.gmain img')){lbGal=g;lb.classList.toggle('single',g.classList.contains('single'));lb.hidden=false;showShot(g,shotIndex(g))}
   });
   lb.addEventListener('click',e=>{if(e.target.closest('.lprev'))showShot(lbGal,shotIndex(lbGal)-1);else if(e.target.closest('.lnext'))showShot(lbGal,shotIndex(lbGal)+1);else lb.hidden=true});
-  addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;else if(e.key==='ArrowLeft')showShot(lbGal,shotIndex(lbGal)-1);else if(e.key==='ArrowRight')showShot(lbGal,shotIndex(lbGal)+1)});
+  addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')lb.hidden=true;else if(lbGal&&e.key==='ArrowLeft')showShot(lbGal,shotIndex(lbGal)-1);else if(lbGal&&e.key==='ArrowRight')showShot(lbGal,shotIndex(lbGal)+1)});
   const first=location.hash.slice(1);if(N[first])sel=first;
   show(sel);log('<b>parth.lan</b> network up · 13 devices online');
   const ro=new ResizeObserver(draw);ro.observe(fig);
